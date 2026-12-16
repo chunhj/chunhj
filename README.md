@@ -1,19 +1,47 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&reversal=true&color=gradient&height=200&text=Recent%20Project&fontSize=60" alt="Recent Project" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=slice&reversal=true&color=gradient&height=200&text=Recent%20Projects&fontSize=60" alt="Recent Projects" width="100%" />
 
-### 개인 프로젝트(최신순)
+<p>꼼꼼하게 구현하고, AI와 최신 기술로 더 나은 방법을 탐구합니다.</p><br/>
 
-📂 **More Projects** 더 많은 프로젝트는 [GitHub Repositories](https://github.com/chunhj?tab=repositories)에서 확인하실 수 있습니다.
+[![Gmail](https://img.shields.io/badge/Gmail-chunhj.kr%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:chunhj.kr@gmail.com)
 
-</div>
+</div><br/>
+
+### 📂 나의 프로젝트를 소개합니다
+
+**More Projects →** 더 많은 프로젝트는 [GitHub Repositories](https://github.com/chunhj?tab=repositories)에서 확인하실 수 있습니다.
 
 ---
 
-## 📌 프로젝트
+## 📌 프로젝트&nbsp; <sub>최신순</sub>
 
-### 🗳 [TOP(Today's Opinion & Poll) · 실시간 투표 서비스](https://github.com/chunhj/top-test-centum)
+### 📨 [GitHub Issue → Discord 알림 전달](https://github.com/chunhj/issue-discord-relay)
+
+**GitHub Issue 이벤트를 안정적으로 수신하고 Discord로 전달하는 서비스**
+
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square)
+
+🔗 [서비스 보기](http://3.34.217.173)
+
+- **이벤트 수신 후 DB에 먼저 저장해 데이터 유실 방지**  
+  DB 저장 완료 후 응답하는 처리 구조
+- **전송 실패 시 첫 전송 포함 최대 5회 시도**  
+  실패 유형별 재시도 정책 적용
+- **동일 이벤트 동시 요청 100건에도 발송 작업 1건만 생성**  
+  DB UNIQUE 제약을 통한 중복 작업 방지
+- **다중 워커 기반 작업 분산 및 장애 복구**  
+  PostgreSQL 잠금 기능을 활용한 `FOR UPDATE SKIP LOCKED` · lease 기반 작업 점유 및 복구
+  
+### 🗳 [Today's Opinion & Poll · 실시간 투표 서비스](https://github.com/chunhj/top-test-centum)
 
 **오디션 프로그램처럼 투표하고 실시간으로 결과를 확인하는 서비스**
 
@@ -38,33 +66,9 @@
 - **목록 조회 응답 시간 약 60% 개선 (103ms → 41ms)**  
   Redis 캐싱 적용 · 로컬 환경 k6 테스트 (동시 50명)
 
-### 📨 [GitHub Issue → Discord 알림 중계](https://github.com/chunhj/issue-discord-relay)
-
-**GitHub Issue 이벤트를 안정적으로 수신하고 Discord로 전달하는 서비스**
-
-![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square)
-
-🔗 [서비스 보기](http://3.34.217.173)
-
-- **이벤트 수신 후 DB에 먼저 저장해 데이터 유실 방지**  
-  DB 저장 완료 후 응답하는 처리 구조
-- **전송 실패 시 최대 5회 자동 재시도**  
-  실패 유형별 재시도 정책 적용
-- **동일 이벤트 동시 요청 100건에도 발송 작업 1건만 생성**  
-  DB UNIQUE 제약을 통한 중복 작업 방지
-- **다중 워커 기반 작업 분산 및 장애 복구**  
-  PostgreSQL 잠금 기능을 활용한 `FOR UPDATE SKIP LOCKED` · lease 기반 작업 점유 및 복구
-
 ### 📚 [Online Bookstore · 온라인 서점](https://github.com/chunhj/mern-bookstore)
 
-**비회원은 무료 도서, 회원은 전체 도서를 이용할 수 있는 온라인 서점**
+**무료 도서 목록과 회원 전용 도서 화면을 제공하는 온라인 서점**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
@@ -74,7 +78,7 @@
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-- **bcrypt 기반 비밀번호 해싱 및 회원 인증**
+- **bcrypt 비밀번호 해싱 및 로그인 구현**
 - **재사용 가능한 React 도서 카드 컴포넌트 구현**
 - **Tailwind CSS를 활용한 반응형 UI 구현**
 
