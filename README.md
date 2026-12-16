@@ -30,13 +30,13 @@
 🔗 [서비스 보기](http://15.164.155.124)
 
 - **중복 투표 및 중복 요청 방지**  
-  <br/>DB 유니크 제약 · 트랜잭션 · Idempotency-Key
+  DB 유니크 제약 · 트랜잭션 · Idempotency-Key
 - **서버 시간을 기준으로 투표 마감 및 결과 공개 제어**  
-  <br/>클라이언트 시간 조작과 무관한 마감 정책 적용
+  클라이언트 시간 조작과 무관한 마감 정책 적용
 - **투표 결과 실시간 갱신**  
-  <br/>Spring SSE(Server-Sent Events)를 통한 서버 푸시
+  Spring SSE(Server-Sent Events)를 통한 서버 푸시
 - **목록 조회 응답 시간 약 60% 개선 (103ms → 41ms)**  
-  <br/>Redis 캐싱 적용 · 로컬 환경 k6 테스트 (동시 50명)
+  Redis 캐싱 적용 · 로컬 환경 k6 테스트 (동시 50명)
 
 ### 📨 [GitHub Issue → Discord 알림 중계](https://github.com/chunhj/issue-discord-relay)
 
@@ -54,13 +54,13 @@
 🔗 [서비스 보기](http://3.34.217.173)
 
 - **이벤트 수신 후 DB에 먼저 저장해 데이터 유실 방지**  
-  <br/>DB 저장 완료 후 응답하는 처리 구조
+  DB 저장 완료 후 응답하는 처리 구조
 - **전송 실패 시 최대 5회 자동 재시도**  
-  <br/>실패 유형별 재시도 정책 적용
+  실패 유형별 재시도 정책 적용
 - **동일 이벤트 동시 요청 100건에도 발송 작업 1건만 생성**  
-  <br/>DB UNIQUE 제약을 통한 중복 작업 방지
+  DB UNIQUE 제약을 통한 중복 작업 방지
 - **다중 워커 기반 작업 분산 및 장애 복구**  
-  <br/>PostgreSQL 잠금 기능을 활용한 `FOR UPDATE SKIP LOCKED` · lease 기반 작업 점유 및 복구
+  PostgreSQL 잠금 기능을 활용한 `FOR UPDATE SKIP LOCKED` · lease 기반 작업 점유 및 복구
 
 ### 📚 [Online Bookstore · 온라인 서점](https://github.com/chunhj/mern-bookstore)
 
