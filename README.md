@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=slice&reversal=true&color=gradient&height=200&text=Recent%20Projects&fontSize=60" alt="Recent Projects" width="100%" />
 
-<p>꼼꼼하게 구현하고, AI와 최신 기술로 더 나은 방법을 탐구합니다.</p><br/>
+<p>더 나은 결과를 위해 고민하고, 그 과정까지 중요하게 생각하는 개발자입니다.</p><br/>
 
 [![Gmail](https://img.shields.io/badge/Gmail-chunhj.kr%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:chunhj.kr@gmail.com)
 
