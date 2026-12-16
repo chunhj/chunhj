@@ -90,10 +90,3 @@ flowchart LR
     B -->|통과| C[자동 배포<br/>AWS EC2]
     C --> D[서비스 실행<br/>Docker Compose]
 ```
-
-| 단계 | TOP | Issue Relay |
-|---|---|---|
-| 테스트 | JUnit, Testcontainers | 백엔드 테스트, 프론트엔드 검사, 이미지 빌드 |
-| 배포 방식 | GitHub OIDC + AWS SSM | SSH |
-| 실행 환경 | AWS EC2, Docker Compose | AWS EC2, Docker Compose |
-| 특징 | SSH 포트를 열지 않고 장기 AWS 키를 저장하지 않음 | 테스트한 커밋을 배포하고 응답 확인 |
