@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=gradient&height=200&text=New%20Project&fontSize=60" alt="New Project" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=gradient&height=200&text=New%20Project&fontSize=60" alt="Recent Project" width="100%" />
 
 ### 개인 프로젝트(최신순)
 
